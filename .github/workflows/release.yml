@@ -1,0 +1,23 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: macos-14
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify
+        run: swift test && ./scripts/verify.sh
+      - name: Package
+        run: ./scripts/package-release.sh
+      - name: Publish GitHub release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh release create "$GITHUB_REF_NAME" dist/QuietTicker-v*-macOS.zip dist/QuietTicker-v*-macOS.zip.sha256 --generate-notes --verify-tag
