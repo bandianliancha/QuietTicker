@@ -10,6 +10,12 @@
 
 QuietTicker keeps the selected contract's integer price in the menu bar and reveals a compact 24-hour range view on demand. It uses the public OKX WebSocket feed, needs no account or API key, and has no Dock icon.
 
+<p align="center">
+  <img src="docs/assets/quietticker-popover.png" width="420" alt="QuietTicker showing BTC/USD price and its 24-hour range">
+</p>
+
+<p align="center"><sub>Preview rendered from the current AppKit views. Prices are illustrative.</sub></p>
+
 ## Highlights
 
 - BTC and ETH perpetuals in USDT-margined and coin-margined variants
@@ -53,6 +59,8 @@ The live check is separate because it requires network access:
 ```
 
 If your Swift toolchain includes XCTest, you can also run `swift test`.
+
+Regenerate the README preview after changing the menu UI with `./scripts/render-readme-preview.sh`.
 
 ## Install
 
