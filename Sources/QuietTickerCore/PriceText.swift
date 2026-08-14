@@ -35,6 +35,9 @@ public enum PriceText {
         formatter.numberStyle = .decimal
         formatter.locale = Locale(identifier: "en_US_POSIX")
         formatter.usesGroupingSeparator = grouped
+        formatter.groupingSeparator = ","
+        formatter.groupingSize = 3
+        formatter.secondaryGroupingSize = 3
         formatter.minimumFractionDigits = minimum
         formatter.maximumFractionDigits = maximum
         return formatter
