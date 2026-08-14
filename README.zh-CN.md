@@ -10,6 +10,12 @@
 
 QuietTicker 在菜单栏中只保留所选合约的整数价格，点开后显示紧凑的 24 小时区间。应用使用 OKX 公共 WebSocket 行情，无需账号或 API Key，也不会显示 Dock 图标。
 
+<p align="center">
+  <img src="docs/assets/quietticker-popover.png" width="420" alt="QuietTicker 显示 BTC/USD 价格与 24 小时区间">
+</p>
+
+<p align="center"><sub>由当前 AppKit 界面代码直接渲染，图中价格仅作展示。</sub></p>
+
 ## 功能
 
 - 支持 BTC、ETH 的 USDT 本位与币本位永续合约
@@ -53,6 +59,8 @@ open dist/QuietTicker.app
 ```
 
 如果 Swift 工具链包含 XCTest，也可以运行 `swift test`。
+
+修改菜单界面后，可运行 `./scripts/render-readme-preview.sh` 重新生成 README 效果图。
 
 ## 安装与自启动
 
